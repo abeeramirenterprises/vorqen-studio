@@ -6,7 +6,7 @@ A responsive static website built with HTML, CSS and vanilla JavaScript.
 - `index.html` — website structure and content
 - `css/style.css` — responsive styling
 - `js/script.js` — mobile navigation, current year and WhatsApp enquiry form
-- `assets/vorqen-logo.jpg` — logo crop created from the Instagram screenshot supplied in this conversation
+- `/vorqen-logo.jpg` — logo crop created from the Instagram screenshot supplied in this conversation
 
 ## Preview locally
 Open `index.html` in a modern browser. For best results, use a local static server.
