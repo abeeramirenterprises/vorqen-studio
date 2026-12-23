@@ -1,29 +1,44 @@
-# VORQEN Studio Website
+VORQEN Studio Website
 
 A responsive static website built with HTML, CSS and vanilla JavaScript.
 
-## Files
-- `index.html` — website structure and content
-- `css/style.css` — responsive styling
-- `js/script.js` — mobile navigation, current year and WhatsApp enquiry form
-- `/vorqen-logo.jpg` — logo crop created from the Instagram screenshot supplied in this conversation
+Files
 
-## Preview locally
-Open `index.html` in a modern browser. For best results, use a local static server.
+- "index.html" — website structure and content
+- "style.css" — responsive styling and visual design
+- "script.js" — mobile navigation, automatic copyright year and WhatsApp enquiry form
 
-## Publish with GitHub Pages
-1. Create a public GitHub repository.
-2. Upload the contents of this folder (not the outer folder itself).
-3. In repository Settings → Pages, choose Deploy from a branch.
-4. Select `main` and `/ (root)`, then Save.
-5. Test the generated `github.io` address before changing any Hostinger DNS records.
+Preview locally
 
-## Custom domain
-Do not configure the custom domain until the GitHub Pages version is tested. When ready, add the domain in GitHub Pages settings and follow GitHub's current DNS instructions. Keep unrelated DNS records unchanged.
+Open "index.html" in a modern browser. For best results, use a local static server.
 
-## Notes
+Publish with GitHub Pages
+
+1. Open the GitHub repository.
+2. Upload the website files directly into the repository root.
+3. Go to Settings → Pages.
+4. Under Build and deployment, select Deploy from a branch.
+5. Select "main" and "/ (root)".
+6. Save and wait for deployment.
+7. Open the published website and test it on desktop and mobile.
+
+Website features
+
+- Responsive dark and neon-green design.
+- Seven service categories.
+- Mobile navigation.
+- WhatsApp enquiry form with a prefilled message.
+- Two WhatsApp contact numbers and two email addresses.
+- Custom quotation enquiries.
+- Local-only Personal Tech Services at Block H, Soan Garden, Islamabad.
+
+Important notes
+
 - The enquiry form opens WhatsApp; it does not store submissions or send them to a server.
-- Facebook is not linked because a public page URL has not been provided.
-- Pricing is shown as custom quotation only.
-- The FitnessPlus.pk entry describes the contributions supplied by the site owner; it does not claim ownership of the FitnessPlus business.
-- Replace `assets/vorqen-logo.jpg` with a higher-resolution original logo later if available.
+- The FitnessPlus.pk section describes actual contributions and does not claim ownership of that business.
+- Pricing is provided through custom quotations.
+- The website uses an embedded SVG monogram logo.
+
+Future improvements
+
+Replace the embedded monogram with a high-resolution original VORQEN logo when available. Add further portfolio projects and case studies as they become available.
